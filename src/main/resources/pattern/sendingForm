@@ -1,0 +1,14 @@
+Date: %s
+Time: %s
+
+ERROR RECEIVED:
+-----------------------------------
+%s
+-----------------------------------
+EXCEPTION WAS INVOKED BY THE VALUE:
+-----------------------------------
+%s
+-----------------------------------
+Application: %s;
+OS Version: %s;
+JRE Version: %s.
