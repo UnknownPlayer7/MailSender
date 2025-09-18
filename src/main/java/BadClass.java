@@ -20,6 +20,7 @@ public class BadClass {
             int attempt = 3;
             while(!sender.sendException()){
                 attempt--;
+                System.out.println(attempt);
                 if(attempt == 0) {
                     break;
                 }
