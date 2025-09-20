@@ -1,3 +1,5 @@
+import message.ExceptionMessage;
+
 public class BadClass {
 
     public static void main(String[] args) {
@@ -15,12 +17,12 @@ public class BadClass {
             }
         } catch (Exception e) {
             var guilty = String.valueOf(suspect);
-            MailExceptionSender sender = new MailExceptionSender(e,guilty,"BadClass");
+            ExceptionMessage message = new ExceptionMessage(e,guilty,BadClass.class.getName());
 
             int attempt = 3;
-            while(!sender.sendException()){
+            while(!message.send()){
                 attempt--;
-                System.out.println(attempt);
+
                 if(attempt == 0) {
                     break;
                 }
